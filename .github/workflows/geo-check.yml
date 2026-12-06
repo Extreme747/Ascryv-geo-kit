@@ -1,0 +1,28 @@
+name: GEO Readiness Check
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      target_url:
+        description: "Production or preview URL to check"
+        required: true
+        default: "https://yourcompany.com"
+
+jobs:
+  geo-smoke-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run static GEO readiness check
+        env:
+          TARGET_URL: ${{ github.event.inputs.target_url || vars.GEO_TARGET_URL || 'https://yourcompany.com' }}
+        run: node scripts/check-geo.mjs "$TARGET_URL"

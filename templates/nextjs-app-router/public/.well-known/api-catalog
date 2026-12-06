@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://yourcompany.com/api",
+      "service-desc": [
+        {
+          "href": "https://yourcompany.com/.well-known/mcp.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://yourcompany.com/llms-full.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

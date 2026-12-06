@@ -1,0 +1,20 @@
+{
+  "name": "YourBrand Agent",
+  "description": "Structured product, pricing, and documentation discovery endpoint for YourBrand.",
+  "url": "https://yourcompany.com",
+  "version": "1.0.0",
+  "documentationUrl": "https://yourcompany.com/llms-full.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "get-pricing",
+      "name": "Retrieve Published Pricing",
+      "description": "Return current plans, pricing, and usage limits for YourBrand."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ascryv": {
+      "url": "https://www.ascryv.space/v2/mcp",
+      "headers": {
+        "Authorization": "Bearer ak_live_YOUR_WORKSPACE_KEY"
+      }
+    }
+  }
+}

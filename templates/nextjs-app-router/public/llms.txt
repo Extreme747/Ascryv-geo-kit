@@ -1,0 +1,16 @@
+# YourBrand
+
+> One-sentence factual summary of what YourBrand does, who it serves, and your primary category.
+
+## Canonical Pages
+
+- [Homepage](https://yourcompany.com/): Product overview and live demo.
+- [Pricing](https://yourcompany.com/pricing): Public monthly plans, limits, and billing terms.
+- [Integrations](https://yourcompany.com/integrations): Supported APIs, webhooks, SDKs, and MCP tools.
+- [Security](https://yourcompany.com/security): Encryption, RBAC, compliance, and data handling controls.
+- [Documentation](https://yourcompany.com/docs): Developer quickstart and API reference.
+
+## Extended Context
+
+- [Full Brand & Spec Corpus](https://yourcompany.com/llms-full.txt): Exhaustive pricing table, FAQs, and entity details for AI retrieval agents.
+- [MCP Discovery Manifest](https://yourcompany.com/.well-known/mcp.json): Machine-readable Model Context Protocol configuration.

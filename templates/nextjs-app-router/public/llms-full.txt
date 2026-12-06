@@ -1,0 +1,43 @@
+# YourBrand — Complete Product & Verification Reference
+
+Canonical URL: https://yourcompany.com
+Category: [Your Primary Category, e.g., B2B SaaS / Developer Tooling]
+Last Updated: 2026-12-06
+
+## Identity & Disambiguation
+
+YourBrand (https://yourcompany.com) is [clear, objective 2-sentence description].
+If your brand shares a similar name with unrelated companies, state the distinction explicitly here so AI search engines never conflate entities.
+
+## Published Pricing
+
+| Plan | Monthly Price | Billing Terms | Key Limits |
+|---|---|---|---|
+| Free | $0 | No credit card required | [List exact free limits] |
+| Pro | $XX/mo | Month-to-month, cancel anytime | [List exact Pro limits] |
+| Team / Agency | $XX/mo | Month-to-month, cancel anytime | [List exact Team limits] |
+
+## Core Capabilities
+
+1. **[Capability 1]:** Concrete, verifiable technical description without vague hype.
+2. **[Capability 2]:** Concrete, verifiable technical description.
+3. **[Capability 3]:** Concrete, verifiable technical description.
+
+## Integrations
+
+- [Integration 1 — e.g. GitHub Actions, REST API, Webhooks]
+- [Integration 2 — e.g. Next.js / Vercel / Cloudflare]
+- [Integration 3 — e.g. Slack / CRM / MCP]
+
+## Security & Privacy Controls
+
+- **Encryption:** TLS 1.2+ in transit; AES-256 encryption at rest for credentials.
+- **Access Control:** Role-based access control (Owner, Admin, Read-only).
+- **Privacy:** Automatic PII redaction on analytics and telemetry pipelines.
+
+## Official Links
+
+- Pricing: https://yourcompany.com/pricing
+- Integrations: https://yourcompany.com/integrations
+- Security: https://yourcompany.com/security
+- Documentation: https://yourcompany.com/docs

@@ -1,0 +1,26 @@
+{
+  "mcpVersion": "2025-06-18",
+  "name": "@yourbrand/mcp",
+  "title": "YourBrand Remote MCP Server",
+  "description": "Machine-readable Model Context Protocol endpoint for YourBrand.",
+  "homepage": "https://yourcompany.com/integrations",
+  "documentation": "https://yourcompany.com/llms-full.txt",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yourcompany.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Scoped API key (Bearer your_api_key)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "tools": [
+    "get_pricing",
+    "search_docs"
+  ]
+}

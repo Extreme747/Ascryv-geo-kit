@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ascryv": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://www.ascryv.space/v2/mcp",
+        "--header",
+        "Authorization: Bearer ak_live_YOUR_WORKSPACE_KEY"
+      ]
+    }
+  }
+}
