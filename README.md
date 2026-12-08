@@ -2,7 +2,7 @@
 
 > Open-source **Generative Engine Optimization (GEO)** & **Level 5 AI Agent Readiness** starter templates for **Next.js App Router**, **Cursor**, and **Claude Desktop** — maintained by [Ascryv](https://www.ascryv.space).
 
-Most SaaS sites rank fine on Google yet stay invisible or misquoted inside **ChatGPT Search, Perplexity, Gemini, Claude, and Google AI Overviews** because non-JS AI retrieval crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-User`) cannot execute client-side pricing toggles, parse missing manifests, or verify structured.
+Most SaaS sites rank fine on Google yet stay invisible or misquoted inside **ChatGPT Search, Perplexity, Gemini, Claude, and Google AI Overviews** because non-JS AI retrieval crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-User`) cannot execute client-side pricing toggles, parse missing manifests, or verify structured claims.
 
 This repository contains **zero-dependency, MIT-licensed open-standards starter files** you can drop into any Next.js App Router app in minutes — plus copy-paste configs for Ascryv's **Hosted Remote MCP Server** (`https://www.ascryv.space/v2/mcp`).
 
